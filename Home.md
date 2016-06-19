@@ -1,6 +1,6 @@
 Welcome to the USRP simple tutorial wiki!
 # What is USRP ?
-Universal Software Radio Peripheral (USRP) is a range of software-defined radios designed and sold by Ettus Research and its parent company, National Instruments. Developed by a team led by Matt Ettus, the USRP product family is intended to be a comparatively inexpensive hardware platform for software radio, and is commonly used by research labs, universities, and hobbyists. (refered from WiKi pedia)
+Universal Software Radio Peripheral (USRP) is a range of software-defined radios designed and sold by Ettus Research and its parent company, National Instruments. Developed by a team led by Matt Ettus, the USRP product family is intended to be a comparatively inexpensive hardware platform for software radio, and is commonly used by research labs, universities, and hobbyists. (cited from WiKi pedia)
 # Installation
 # First Gnuradio Project: Extracting ZigBee signal from Wi-Fi device.
 ## In first project, our goal is to extract ZigBee signal from Wi-Fi device.
