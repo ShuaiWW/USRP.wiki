@@ -14,6 +14,6 @@
 
    3.1 [Bandpadd Filter](https://github.com/ShuaiWW/USRP/wiki#project-1-bandpass-filter)
 
-   3.2 Switch Channel
+   3.2 [Switch Channel](https://github.com/ShuaiWW/USRP/wiki#project-2--recording-received-signal-power-into-a-file)
 
    3.3 Record RSSI 
