@@ -7,3 +7,5 @@
 2. [Explore USRP!](https://github.com/ShuaiWW/USRP/wiki#lets-explore-how-to-use-usrp)
 
    2.1 [Install Dependencies](https://github.com/ShuaiWW/USRP/wiki#we-need-to-install-dependencies-via-following-command)
+
+   2.2 [Build Gnuradio](https://github.com/ShuaiWW/USRP/wiki#we-should-can-build-gnuradio-now)
