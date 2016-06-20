@@ -10,5 +10,10 @@
 
 2. [Some Hints](https://github.com/ShuaiWW/USRP/wiki#some-hints-about-programming-on-usrp)
 
-2. [Explore USRP!](https://github.com/ShuaiWW/USRP/wiki#lets-explore-how-to-use-usrp)
+3. [Explore USRP!](https://github.com/ShuaiWW/USRP/wiki#lets-explore-how-to-use-usrp)
 
+   3.1 [Bandpadd Filter](https://github.com/ShuaiWW/USRP/wiki#project-1-bandpass-filter)
+
+   3.2 Switch Channel
+
+   3.3 Record RSSI 
