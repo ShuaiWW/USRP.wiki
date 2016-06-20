@@ -1,2 +1,3 @@
- [Install USRP ](https://github.com/ShuaiWW/USRP/wiki#installation)
-[Explore USRP!](https://github.com/ShuaiWW/USRP/wiki#lets-explore-how-to-use-usrp)
+1.  [Install USRP ](https://github.com/ShuaiWW/USRP/wiki#installation)
+
+2. [Explore USRP!](https://github.com/ShuaiWW/USRP/wiki#lets-explore-how-to-use-usrp)
