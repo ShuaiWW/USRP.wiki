@@ -5,3 +5,5 @@
     1.2 [Install Gnuradio](https://github.com/ShuaiWW/USRP/wiki#after-getting-uhd-we-should-start-to-install-gnuradio)
 
 2. [Explore USRP!](https://github.com/ShuaiWW/USRP/wiki#lets-explore-how-to-use-usrp)
+
+   2.1 [Install Dependencies](https://github.com/ShuaiWW/USRP/wiki#we-need-to-install-dependencies-via-following-command)
