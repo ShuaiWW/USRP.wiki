@@ -9,7 +9,7 @@ A simple way to control USRP is to use gnuradio which is a software for processi
  
 After installing linux OS (for example UBUNTU 14.04) on PC, we need to install Gnuradio and UHD which is a driver of USRP on our computer. Actually, the only correct sequence is to install UHD first and Gnuradio later. This is because installing gnuradio would also install some depencies including UHD which is not latest stable version and might cause some strange issues. 
 
-##Now, let’s install UHD.
+##let’s install UHD.
 [http://files.ettus.com/manual/](http://files.ettus.com/manual/) In this webpage, we should determine installing binaries or building and installing UHD manually. My suggestion is to build UHD from source. If we installed via UHD packages from UBUNTU repositories, the version of UHD would be 003.005 which is rather old and could not support USRP well. 
 Building and installing UHD from source is easy, we can follow this page: http://files.ettus.com/manual/page_build_guide.html.  
 
@@ -20,14 +20,13 @@ we should decide installing gnuradio via the gnuradio package from OS's standard
 
 1. Via Ubuntu software repository.
 
+  In this way, we would get gnuradio after typing “apt-get install gnuradio” into terminal. Then we could use some build-in applications such as “uhd-fft” which could monitor raw signal received by USRP.  In addition, we could use “gnuradio-companion” to build our own GRC flow diagram like:
 
-In this way, we would get gnuradio after typing “apt-get install gnuradio” into terminal. Then we could use some build-in applications such as “uhd-fft” which could monitor raw signal received by USRP.  In addition, we could use “gnuradio-companion” to build our own GRC flow diagram like:
+  ![](https://github.com/ShuaiWW/USRP/blob/master/example1.png)
 
-![](https://github.com/ShuaiWW/USRP/blob/master/example1.png)
+  However, we could not modify build-in blocks/modules because we do not have gnuradio source code. In most time, functions of build-in blocks are insufficient for us to implement our design and we need to build our own blocks and even modify gnuradio source code. For instance, if we want to switch center frequency as we control, we need to modify source code of USRP_SOURCE block which is a part of gnuradio. 
 
-However, we could not modify build-in blocks/modules because we do not have gnuradio source code. In most time, functions of build-in blocks are insufficient for us to implement our design and we need to build our own blocks and even modify gnuradio source code. For instance, if we want to switch center frequency as we control, we need to modify source code of USRP_SOURCE block which is a part of gnuradio. 
-
-In conclusion, if we only want to try some build-in applications and do some trivial experiments we can use this way to install gnuradio.
+  In conclusion, if we only want to try some build-in applications and do some trivial experiments we can use this way to install gnuradio.
 
 2. Building and installing Gnuradio from source code.
  
@@ -44,14 +43,14 @@ python-sip python-sip-dev    `
 
 Maybe some of above dependencies ( libboost1.55-all-dev )  would cause some exceptions and failure. Don’t worry, we can remove libboost1.55-all-dev from above command and execute above command again.
 
-Then set QT environment via:
+ Then set QT environment via:
 
 `export PYTHONPATH=/opt/qt/lib/python2.7/dist-package`
 
-Now, we have already finished installing all dependencies!
+ Now, we have already finished installing all dependencies!
  
 ###we should can build Gnuradio now:
-After downloading gnuradio source code, we should enter the directory of source code:
+ After downloading gnuradio source code, we should enter the directory of source code:
 Configure and build GNU Radio:
 
 `cd gnuradio`
@@ -66,13 +65,13 @@ Configure and build GNU Radio:
 
 `sudo make install`
 
-Now, we have already finished installing Gnuradio. Let’s test our Gnuradio. We should turn on USRP (N210) and connect USRP with PC through Ethernet cable. And we should set IP address of our PC to 192.168.10.1 or other IP addresses except 192.168.10.2 which is the address of USRP.
+ Now, we have already finished installing Gnuradio. Let’s test our Gnuradio. We should turn on USRP (N210) and connect USRP with PC through Ethernet cable. And we should set IP address of our PC to 192.168.10.1 or other IP addresses except 192.168.10.2 which is the address of USRP.
  
-"uhd_fft" is a build-in application in Gnuradio and it can show us frequency information of received signal. We can run following command to start monitoring signal on 2.412Ghz:
+ "uhd_fft" is a build-in application in Gnuradio and it can show us frequency information of received signal. We can run following command to start monitoring signal on 2.412Ghz:
 
-`uhd_fft –f 2.412G.`
+ `uhd_fft –f 2.412G.`
 
-In most cases, this command would not run successfully and print following errors:
+ In most cases, this command would not run successfully and print following errors:
 
 `Linux; GNU C++ version 4.6.3; Boost_104800; UHD_003.010.002-168-gddae9468` 
 
@@ -120,40 +119,50 @@ Now, we can execute “uhd_fft –f 2.412G” successfully. If we want to get gn
 
 With USRP we can do anything.
 
-# Some hints about programming on USRP
+## Some hints about programming on USRP
 
 1.	Connecting blocks in GRC.
 
-We can implement our trivial design via connecting some DSP blocks in GRC diagram. We can read this tutorial:
+  We can implement our trivial design via connecting some DSP blocks in GRC diagram. We can read this tutorial:
 http://gnuradio.org/redmine/projects/gnuradio/wiki/Guided_Tutorial_GRC
  
 2.	Building our own module/block
 
-Sometimes, we need some functions beyond what gnuradio could provide. We can browse this website:
+  Sometimes, we need some functions beyond what gnuradio could provide. We can browse this website:
 http://gnuradio.org/redmine/projects/gnuradio/wiki/OutOfTreeModules. It would help us to learn how to create our own blocks.
 
 3.	Communication between blocks:
 
-When we need to make blocks communicate with each other, in other words, get some data from other blocks, we should read:
+  When we need to make blocks communicate with each other, in other words, get some data from other blocks, we should read:
 http://gnuradio.org/doc/doxygen/page_msg_passing.html and 
 http://gnuradio.org/doc/doxygen/page_stream_tags.html
 Gnuradio uses 2 ways to pass messages between blocks: one is msg_passing, the other is stream_tag.
 
+I can't wait to play USRP right now!
 
+***
 
- 
-# Let's move on to a tough project: Recording received Signal power into a file.
-## At this time, our goal is to 
+#Let's explore how to use USRP!
+To be established.
+***
+
+To be established.
+##Project 1: Bandpass Filter
+*** 
+
+##Project 2 : Recording received Signal power into a file.
+ Let's move on to a tough project，at this time, our goal is to 
 
 1. First step is to  
 # After finishing above 2 easy projects, let's play a difficult game: switching center frequency of USRP as we control
 ##How to switch center frequency?
-It seems that 
 
-# We are so smart. But we have to do a more complicated project: Recording power value of signal received in last project.
-Okay, let's see what we need to do in this project. 
+
+
+##Project 3 : Recording power value of signal received in last project.
+We are so smart. But we have to do this complicated project. Okay, let's see what we need to do in this project. 
 If we use the previous method to record power of received signal, record file would not contain center frequency of signal. That's not what we want.
-So, we 
 
-# We win!
-We can speak out loudly that we are familiar with USRP right now! We have already learned how to use this device. Even we just did some simple experiment, that's enough.
+
+## We win!
+We can speak out loudly that we are familiar with USRP right now! We have already learned how to use this device. Even we just did some simple experiment, that's enough for us to start working with USRP.
