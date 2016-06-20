@@ -3,6 +3,9 @@
 ## Let's learn USRP from first person view in a simple way.
 # What is USRP ?
 Universal Software Radio Peripheral (USRP) is a range of software-defined radios designed and sold by Ettus Research and its parent company, National Instruments. Developed by a team led by Matt Ettus, the USRP product family is intended to be a comparatively inexpensive hardware platform for software radio, and is commonly used by research labs, universities, and hobbyists. (cited from WiKi pedia)
+
+Don't be afraid about this definition. To my understanding, USRP is only a device which can recieve wireless signal and output signal as complex format. Here is a figure can illustrate how USRP works:
+
 # Installation
 A simple way to control USRP is to use gnuradio which is a software for processing signal on PC. It’s pretty easy to use gnuradio through connecting several signal processing blocks in a flow diagram which is called GRC in gnuradio:
 ![](https://github.com/ShuaiWW/USRP/blob/master/example1.png)
