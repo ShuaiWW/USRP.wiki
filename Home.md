@@ -1,4 +1,4 @@
-#Welcome to the USRP simple tutorial wiki!
+#Welcome to the USRP simple tutorial!
 
 ## Let's learn USRP from first person view in a simple way.
 # What is USRP ?
