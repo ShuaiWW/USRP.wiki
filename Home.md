@@ -164,5 +164,16 @@ We are so smart. But we have to do this complicated project. Okay, let's see wha
 If we use the previous method to record power of received signal, record file would not contain center frequency of signal. That's not what we want.
 
 
+## 802.15.4 and 802.11 Implementation
+
+ 
+
+ https://github.com/bastibl/gr-ieee802-15-4 is a implementation of 802.15.4. It can work so well on USRP and get correct ZigBee packets. We can install this implementation very easy. If we want to do some research about packets recovery or interference on ZigBee, this implementation would help us a lot.
+
+ https://github.com/bastibl/gr-ieee802-11 is a implementation of 80211 protocol. Actually, it only works well when bandwidth is set to10Mhz (802.11P) while it can get only a few packets when bandwidth is set to 20Mhz.
+
+
+
+
 ## We win!
 We can speak out loudly that we are familiar with USRP right now! We have already learned how to use this device. Even we just did some simple experiment, that's enough for us to start working with USRP.
