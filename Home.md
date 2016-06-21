@@ -152,6 +152,9 @@ To be established.
 To be established.
 ##Project 1: Bandpass Filter
 *** 
+We are going to use Gnuradio-companion to build a band pass filter and extract  
+
+
 
 ##Project 2 : Recording received Signal power into a file.
  Let's move on to a tough project，at this time, our goal is to 
